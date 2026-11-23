@@ -31,6 +31,8 @@ DEFECT_DESC_MAP = {
     # ULLDJ 系列
     "ULLDJ1": "引線沾黑膠", "ULLDJ2": "銅殼沾黑膠", "ULLDJ3": "引線銅殼受傷",
     "ULLDJ4": "髒污", "ULLDJ5": "Sleeve 異常", "ULLDJ6": "膠量異常", "ULLDJ7": "VM Others",
+    "ULLDJ8": "黑膠氣泡",  # 2026.11.11 code table: Gen 1 + Gen 1.5
+    "ULLDJ9": "引線銅殼沾金",  # 2026.11.11 code table: Gen 1 only
     # ULLDR 系列 (Gen 1.5)
     "ULLDR1": "ASM站Strip 破裂", "ULLDR2": "Chip 髒污", "ULLDR3": "引線未落下",
     "ULLDR4": "ASM站機台異常", "ULLDR5": "Strip 爆板", "ULLDR6": "ASM Others", "ULLDR7": "ASM Others",
