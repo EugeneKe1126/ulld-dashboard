@@ -17,7 +17,8 @@ DEFECT_DESC_MAP = {
     "ULLDE7": "Underfill Others",
     # ULLDF 系列
     "ULLDF1": "Strip膠膜未切斷", "ULLDF2": "Strip髒污", "ULLDF3": "Strip 破裂",
-    "ULLDF4": "Dice 飛落", "ULLDF5": "Strip切割異常", "ULLDF7": "Strip Mount/Saw Others",
+    "ULLDF4": "Dice 飛落", "ULLDF5": "Strip切割異常", "ULLDF6": "IC/CAP 缺件",
+    "ULLDF7": "Strip Mount/Saw Others",
     # ULLDG 系列 (Gen 1.0)
     "ULLDG1": "ASM站Strip 破裂", "ULLDG2": "Chip 偏移", "ULLDG3": "Chip 髒污",
     "ULLDG4": "燒結銀膠量異常", "ULLDG5": "ASM站機台異常", "ULLDG6": "Strip 爆板", "ULLDG7": "ASM Others",
